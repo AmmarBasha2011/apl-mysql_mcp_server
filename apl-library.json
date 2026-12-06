@@ -1,0 +1,20 @@
+{
+  "name": "mysql_mcp_server",
+  "package": "mysql_mcp_server",
+  "version": "1.0.0",
+  "title": "مكتبة mysql_mcp_server — مكتبة mysql_mcp_server للغة APL للغة APL",
+  "description": "مكتبة mysql_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة mysql_mcp_server.",
+  "entry": "mysql_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mysql_mcp_server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mysql_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mysql_mcp_server"
+}
